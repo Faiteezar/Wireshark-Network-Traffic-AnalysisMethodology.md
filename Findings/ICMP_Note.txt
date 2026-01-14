@@ -1,0 +1,7 @@
+ICMP Traffic Observations:
+
+1. ICMP traffic shows request and reply patterns between two specific IP addresses.
+2. Source and destination IPs alternate, indicating a direct one-to-one communication.
+3. Unlike NBNS, ICMP is unicast, not broadcast.
+4. Observing ICMP traffic helps identify active probing or reconnaissance attempts.
+5. Analysts can distinguish normal network activity from scanning by studying ICMP patterns.

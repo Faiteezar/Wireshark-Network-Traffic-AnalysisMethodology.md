@@ -1,0 +1,7 @@
+NBNS Traffic Observations:
+
+1. NBNS is a broadcast-based protocol used for name resolution in the local network.
+2. During the capture, multiple NBNS packets were observed from the host.
+3. Source IP and destination IP appear to be the same or broadcast, indicating local network announcements.
+4. NBNS traffic can be exploited by attackers via name poisoning to capture credentials.
+5. Understanding normal NBNS behavior is important to distinguish legitimate network chatter from malicious activity.
